@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+ 
+{% extends "base.html" %}
+
+{% block content %}
+
+    <h2>This is my Home Page</h2>
+    <p>Welcome to the homepage. <br><br>
+       This is the Home page. Navigate using the links above.
+    </p>
+
+    <h3>Login</h3>
+    <form method="POST">
+
+        User<input type="text" name="username"> <br><br>
+
+        <input type="password" name="password"> <br><br>
+
+        <button type="submit">Login</button>
+    </form>
+{% endblock %}
+
+</body>
+</html>

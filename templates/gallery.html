@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    {% extends "base.html" %}
+    {% block content %}
+    <h1>Photo Gallery</h1>
+    <div class="gallery">
+        <div class="imgdiv">
+            <img src="static/IMG_20241203_132325_673.jpg" alt="Photo 1"> <br>
+        <button type="submit"><a href="/image1">Click here to view full image</a></button>
+        </div>
+
+        <div class="imgdiv">
+            <img src="static/IMG_20241203_132454_173.jpg" alt="Photo 2"> <br>
+        <button type="submit">Click here to view full image</button>
+        </div>
+
+        <div class="imgdiv">
+           <img src="static/IMG_20241207_094504_524.jpg" alt="Photo 3"> <br>
+        <button type="submit">Click here to view full image</button>
+        </div>
+
+         <div class="imgdiv">
+            <img src="static/IMG_20241207_094506_625.jpg" alt="Photo 4"> <br>
+        <button type="submit">Click here to view full image</button>
+        </div>
+        
+           <div class="imgdiv">
+             <img src="static/IMG_20241217_141525_819.jpg" alt="Photo 5"> <br>
+        <button type="submit">Click here to view full image</button>
+        </div>
+
+           <div class="imgdiv">
+           <img src="static/IMG_20241217_141620_564.jpg" alt="Photo 6"> <br>
+        <button type="submit">Click here to view full image</button>
+        </div>
+
+           <div class="imgdiv">
+           <img src="static/IMG_20241217_141658_729.jpg" alt="Photo 7"><br>
+        <button type="submit">Click here to view full image</button>
+        </div>
+
+           <div class="imgdiv">
+             <img src="static/IMG_20250102_150921_829.jpg" alt="Photo 8"> <br>
+        <button type="submit">Click here to view full image</button>
+        </div>
+
+           <div class="imgdiv">
+             <img src="static/IMG_20250102_150923_425.jpg" alt="Photo 9"> <br>
+        <button type="submit">Click here to view full image</button>
+        </div>
+           
+      
+    </div>
+    {% endblock %}
+</body>
+</html>
